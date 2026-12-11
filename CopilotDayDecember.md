@@ -32,7 +32,7 @@ For doing this, you will receive one (1) Sweepstakes entry.
 
 Entry Criteria and Terms: All elements must be included to be eligible. The account settings for your entry must be set to “unprotected” or “public” to be eligible. If your account is private, your entry will NOT be eligible; you must change the setting on your account from private to “public” or “unprotected”. The Platform will be the official time clock for the Sweepstakes.
 
-This Sweepstakes is in no way sponsored, endorsed, or administered by, or associated with, the Platforms. You understand that you are providing your information to the Sponsor and not to the Platforms. The information you provide will only be used for administering the Sweepstakes and to contact you if you are a winner, or as otherwise outlined in Section 10 (Privacy) below.
+This Sweepstakes is in no way sponsored, endorsed, or administered by, or associated with, the Platforms. You understand that you are providing your information to the Sponsor and not to the Platforms. The information you provide will only be used for administering the Sweepstakes and to contact you if you are a winner, or as otherwise outlined in Section 11 (Privacy) below.
 
 The entry limit is one (1) per person overall. Any attempt by you to obtain more than the stated number of entries by using multiple/different accounts, identities, registrations, logins, or any other methods will void your entries and you may be disqualified. Use of any automated system to participate is prohibited.
 
